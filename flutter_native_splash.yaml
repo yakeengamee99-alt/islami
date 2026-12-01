@@ -1,0 +1,38 @@
+flutter_native_splash:
+ 
+  color: "#202020"  ##====================================[REQUIRED]==========
+  color_dark: "#202020"
+  
+
+  
+  image:                assets/images/image1.png
+  image_dark:          assets/images/image1.png
+ 
+  branding:      assets/images/route1.png
+  branding_dark: assets/images/route1.png
+ 
+
+ 
+  fullscreen: true                
+  
+  
+  android_12:
+    # background color
+    color: "#202020"
+    color_dark: "#202020"
+
+    # center-logo
+    # If this parameter is not specified, the app's launcher icon will be used instead. 
+    # Please note that the splash screen will be clipped to a circle on the center of the screen. 
+    # with background: 960×960 px (fit within circle 640px in diameter)    
+    # without background: 1152×1152 px (fit within circle 768px in diameter)
+    # ensure that the most important design elements of your image are placed within a circular area 
+    image: assets/images/ic_splash(2) .png 
+    image_dark: assets/images/ic_splash(2) .png 
+
+    
+
+    # branding:
+    # The branding image dimensions must be 800x320 px.
+    branding:      assets/images/route1.png  
+    branding_dark: assets/images/route1.png
